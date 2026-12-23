@@ -14,7 +14,7 @@
 
 	<ui:define name="demo">
 		<h3>Enter a text or link and scan the QR code with your phone</h3>
-		<h:form>
+		<h:form onsubmit="return false">
 			<h:panelGrid columns="3">
 				<o:outputLabel for="text" value="Text" />
 				<h:inputText id="text" value="#{qrCodeBean.text}" size="50" maxlength="200">
