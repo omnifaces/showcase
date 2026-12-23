@@ -91,6 +91,8 @@
 
 	<!-- Servlets and filters. -->
 
+	<request-character-encoding>UTF-8</request-character-encoding>
+
 	<servlet>
 		<servlet-name>facesServlet</servlet-name>
 		<servlet-class>jakarta.faces.webapp.FacesServlet</servlet-class>
@@ -100,15 +102,6 @@
 		<servlet-name>facesServlet</servlet-name>
 		<url-pattern>*.xhtml</url-pattern>
 	</servlet-mapping>
-
-	<filter>
-		<filter-name>characterEncodingFilter</filter-name>
-		<filter-class>org.omnifaces.filter.CharacterEncodingFilter</filter-class>
-	</filter>
-	<filter-mapping>
-		<filter-name>characterEncodingFilter</filter-name>
-		<servlet-name>facesServlet</servlet-name>
-	</filter-mapping>
 
 	<filter>
 		<filter-name>compressedResponseFilter</filter-name>

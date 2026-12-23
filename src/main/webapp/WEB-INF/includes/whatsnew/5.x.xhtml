@@ -4,6 +4,33 @@
     xmlns:p="primefaces"
     xmlns:os="omnifaces.showcase"
 >
+    <h2 id="5_6">What's new in OmniFaces 5.6?</h2>
+    <p><em>Release date: 23 Dec, 2026</em></p>
+
+    <h3 id="added_5_6">Added in OmniFaces 5.6</h3>
+    <ul>
+        <li><os:githubLink issue="1051" /><h:link outcome="/components/qrCode"><code>&lt;o:qrCode&gt;</code></h:link> which renders a QR code as inline SVG image; the encoder is also available as utility class <code>QrCodes</code></li>
+        <li><os:githubLink issue="619" /><h:link outcome="/components/highlight"><code>&lt;o:highlight&gt;</code></h:link> got a <code>changedClass</code> attribute to highlight all inputs whose value has been changed by the enduser, and an <code>errorClass</code> attribute which replaces <code>styleClass</code></li>
+        <li><os:githubLink issue="1011" /><h:link outcome="/components/viewAction"><code>&lt;o:viewAction&gt;</code></h:link> now also accepts a value expression as <code>action</code>, such as a resource bundle key, a map key or a bean property</li>
+    </ul>
+
+    <h3 id="changed_5_6">Changed in OmniFaces 5.6</h3>
+    <ul>
+        <li><os:githubLink issue="619" /><h:link outcome="/components/highlight"><code>&lt;o:highlight&gt;</code></h:link> <code>styleClass</code> attribute has been deprecated; use <code>errorClass</code> instead</li>
+        <li><os:githubLink issue="619" /><h:link outcome="/components/highlight"><code>&lt;o:highlight&gt;</code></h:link> JavaScript function <code>OmniFaces.Highlight.apply()</code> has been renamed to <code>OmniFaces.Highlight.highlightErrors()</code>, and the error class is now also set on the label of a PrimeFaces input</li>
+        <li><os:githubLink issue="1044" /><h:link outcome="/filters/CharacterEncodingFilter"><code>CharacterEncodingFilter</code></h:link> has been deprecated for removal; use <code>&lt;request-character-encoding&gt;</code> in <code>web.xml</code> instead</li>
+        <li><os:githubLink commit="01af7b2" /><code>omnifaces.js</code> does not anymore contain fallbacks for browsers without <code>IntersectionObserver</code>, <code>navigator.sendBeacon</code> or <code>XMLHttpRequest</code>; those browsers could already not parse the script</li>
+    </ul>
+
+    <h3 id="fixed_5_6">Fixed in OmniFaces 5.6</h3>
+    <ul>
+        <li><os:githubLink issue="1053" /><h:link outcome="/validators/validateBean"><code>&lt;o:validateBean&gt;</code></h:link> ignored the submitted values when there was another one for the same bean in the same form (regression of 5.4.2)</li>
+        <li><os:githubLink issue="1066" /><h:link outcome="/functions/Strings"><code>o:flagEmoji()</code></h:link> returned wrong symbols when the country code contains a letter outside A to Z</li>
+        <li><a href="#" onclick="PF('widget_versions').select(1);functions.scrollTo('fixed_4_7_21');return false;">Remaining fixes are same as in 4.7.21</a></li>
+    </ul>
+
+    <hr />
+
     <h2 id="5_5_9">What's new in OmniFaces 5.5.9?</h2>
     <p><em>Release date: 13 Dec, 2026</em></p>
 

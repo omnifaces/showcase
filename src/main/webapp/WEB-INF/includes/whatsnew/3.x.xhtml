@@ -4,6 +4,25 @@
     xmlns:p="primefaces"
     xmlns:os="omnifaces.showcase"
 >
+    <h2 id="3_14_31">What's new in OmniFaces 3.14.31?</h2>
+    <p><em>Release date: 23 December 2026</em></p>
+
+    <h3 id="fixed_3_14_31">Fixed in OmniFaces 3.14.31</h3>
+    <ul>
+        <li><os:githubLink issue="1046" /><h:link outcome="/utils/Servlets"><code>Servlets#toParameterMap()</code></h:link> cut off a value at the first equals sign, such as the padding of a Base64 string</li>
+        <li><os:githubLink issue="1048" /><h:link outcome="/validators/validateBean"><code>&lt;o:validateBean&gt;</code></h:link> showed the message of an invalid property twice when the bean was validated as well</li>
+        <li><os:githubLink issue="1049" /><h:link outcome="/validators/validateBean"><code>&lt;o:validateBean&gt;</code></h:link> failed on TomEE when the bean has a class level constraint, and did not validate <code>@Valid</code> nested properties of an intercepted bean</li>
+        <li><os:githubLink issue="1067" /><h:link outcome="/validators/validateBean"><code>&lt;o:validateBean&gt;</code></h:link> with <code>method="validateActual"</code> did not see the field values of an intercepted bean on TomEE</li>
+        <li><os:githubLink issue="1054" /><h:link outcome="/validators/validateBean"><code>&lt;o:validateBean&gt;</code></h:link> left its internal validator behind in the view state when another one in the same form threw an exception</li>
+        <li><os:githubLink issue="1055" /><h:link outcome="/utils/Components"><code>Components#buildView()</code></h:link> left out <code>@ResourceDependency</code> resources on Mojarra when another view was already built in the same request</li>
+        <li><os:githubLink issue="1057" commit="3c00c2d" /><h:link outcome="/components/tree"><code>SortedTreeModel</code></h:link> returned the wrong child index when children were not added in the sort order, and could return stale or duplicate children</li>
+        <li><os:githubLink issue="1059" /><h:link outcome="/functions/Arrays"><code>of:splitArray()</code></h:link> failed on a primitive array</li>
+        <li><os:githubLink issue="1061" /><h:link outcome="/push/socket"><code>&lt;o:socket&gt;</code></h:link> did not always fire the <code>@Closed</code> event on WildFly, especially not when the connection was aborted</li>
+        <li><os:githubLink issue="1062" /><h:link outcome="/utils/Components"><code>Components#getCurrentActionSource()</code></h:link> returned <code>null</code> when the ajax request was fired by a <code>&lt;h:selectOneRadio&gt;</code> or <code>&lt;h:selectManyCheckbox&gt;</code></li>
+    </ul>
+
+    <hr />
+
     <h2 id="3_14_30">What's new in OmniFaces 3.14.30?</h2>
     <p><em>Release date: 13 December 2026</em></p>
 
